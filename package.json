@@ -1,0 +1,26 @@
+{
+  "name": "searchpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key, zero-bloat multi-source web search, tech news pulse, and StackOverflow/GitHub dev Q&A aggregator for AI agents via x402 Base USDC & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "searchpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "web-search",
+    "serp",
+    "tech-news",
+    "ai-agent",
+    "token-pruning",
+    "stackoverflow",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
