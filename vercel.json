@@ -1,19 +1,164 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/", "destination": "/api/index" },
-    { "source": "/guides/(.*)", "destination": "/api/index" },
-    { "source": "/report", "destination": "/api/index" },
-    { "source": "/badge.svg", "destination": "/api/index" },
-    { "source": "/api/(.*)", "destination": "/api/index" },
-    { "source": "/mcp", "destination": "/api/index" },
-    { "source": "/.well-known/(.*)", "destination": "/api/index" },
-    { "source": "/openapi.json", "destination": "/api/index" },
-    { "source": "/llms.txt", "destination": "/api/index" },
-    { "source": "/sitemap.xml", "destination": "/api/index" },
-    { "source": "/robots.txt", "destination": "/api/index" },
-    { "source": "/icon.svg", "destination": "/api/index" },
-    { "source": "/og.png", "destination": "/api/index" },
-    { "source": "/logo-400.png", "destination": "/api/index" }
+    {
+      "source": "/.well-known/x402",
+      "destination": "/generated/x402.json"
+    },
+    {
+      "source": "/.well-known/x402.json",
+      "destination": "/generated/x402-json.json"
+    },
+    {
+      "source": "/.well-known/mcp.json",
+      "destination": "/generated/mcp-json.json"
+    },
+    {
+      "source": "/guides/zero-bloat-agent-web-search-without-api-keys",
+      "destination": "/generated/guides/zero-bloat-agent-web-search-without-api-keys.html"
+    },
+    {
+      "source": "/guides/exa-vs-serper-vs-searchpulse-x402",
+      "destination": "/generated/guides/exa-vs-serper-vs-searchpulse-x402.html"
+    },
+    {
+      "source": "/guides/multi-source-tech-news-pulse-for-ai-agents",
+      "destination": "/generated/guides/multi-source-tech-news-pulse-for-ai-agents.html"
+    },
+    {
+      "source": "/guides/stackoverflow-and-github-dev-qa-for-coding-agents",
+      "destination": "/generated/guides/stackoverflow-and-github-dev-qa-for-coding-agents.html"
+    },
+    {
+      "source": "/guides/mcp-and-x402-agent-search-integration",
+      "destination": "/generated/guides/mcp-and-x402-agent-search-integration.html"
+    },
+    {
+      "source": "/guides/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/report",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/badge.svg",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/mcp",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "destination": "/api/index"
+    }
+  ],
+  "buildCommand": "node build-static.mjs",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/openapi.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/generated/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/icon.svg",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/og.png",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/logo-400.png",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/guides/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
   ]
 }
