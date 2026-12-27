@@ -1,5 +1,7 @@
 # SearchPulse x402 · 零膨胀 AI 搜索与科技情报聚合引擎
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-searchpulse-x402-4d18e784/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-searchpulse-x402-4d18e784)
+
 Zero-API-key, zero-bloat web news search, multi-source tech news pulse, and StackOverflow/GitHub engineering Q&A for AI agents via x402 Base USDC & MCP.
 
 ## Links
